@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+<parameter name="browser" value="chrome"></parameter>
+  	
+ 
+  	<test name="SmokeTests">
+  		<groups>
+  			<run>
+  				<include name="smoke"/>
+  			</run>
+  		</groups>
+   		<classes>
+    		 <class name="assignment.TestCase1_GiftCard"/>
+      		 <class name="assignment.AllSocialMediaLinks"/>
+       </classes>
+  	</test>
+  
+  	<test name="RegressionTest">
+  		<groups>
+  			<run>
+  				<include name="regression"/>
+  			</run>
+  		</groups>
+  	 	<classes>
+     		 <class name="assignment.FacebookAccountCreation"/>
+      	 	 <class name="assignment.RemoveHighestPriceProduct"/>
+      	 	 <class name="assignment.TwitterAccount"/>
+     	</classes>
+  	</test>
+   
+ 
+</suite> <!-- Suite -->

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <parameter name="browser" value="chrome"/>
+  <test thread-count="5" name="SmokeTests(failed)">
+    <groups>
+      <run>
+        <include name="smoke"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="assignment.AllSocialMediaLinks">
+        <methods>
+          <include name="allSocialLinksTest"/>
+        </methods>
+      </class> <!-- assignment.AllSocialMediaLinks -->
+      <class name="assignment.TestCase1_GiftCard">
+        <methods>
+          <include name="giftCardTest"/>
+        </methods>
+      </class> <!-- assignment.TestCase1_GiftCard -->
+    </classes>
+  </test> <!-- SmokeTests(failed) -->
+  <test thread-count="5" name="RegressionTest(failed)">
+    <groups>
+      <run>
+        <include name="regression"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="assignment.RemoveHighestPriceProduct">
+        <methods>
+          <include name="removeHighestPrice"/>
+        </methods>
+      </class> <!-- assignment.RemoveHighestPriceProduct -->
+      <class name="assignment.FacebookAccountCreation">
+        <methods>
+          <include name="facebookTest"/>
+        </methods>
+      </class> <!-- assignment.FacebookAccountCreation -->
+      <class name="assignment.TwitterAccount">
+        <methods>
+          <include name="twitterAccountCreation"/>
+        </methods>
+      </class> <!-- assignment.TwitterAccount -->
+    </classes>
+  </test> <!-- RegressionTest(failed) -->
+</suite> <!-- Failed suite [Suite] -->
